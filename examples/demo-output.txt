@@ -1,0 +1,21 @@
+STUDYLOAD | Study Workload Analyzer
+Window: 2026-12-07 through 2026-12-20 (inclusive)
+Weekly limit: 16 h
+Upcoming: 7 | Overdue: 1 | Later: 1 | Completed: 1
+
+WEEKLY LOAD (hours grouped by due date)
+2026-12-07 | 4 task(s) | 18.5 h | OVER BY 2.5 h
+2026-12-14 | 3 task(s) | 14 h | within limit
+
+BUSIEST DUE DATE
+2026-12-10 | 2 task(s) | 11 h
+
+TASK QUEUE
+2026-12-06 | high | 2 h | Functional Programming | Accumulator exercise | OVERDUE
+2026-12-08 | medium | 4.5 h | Databases | Schema draft
+2026-12-10 | high | 6 h | Functional Programming | Parse CSV, preserve quotes
+2026-12-10 | medium | 5 h | Web Programming | Client-side validation
+2026-12-12 | low | 3 h | Statistics | Problem set
+2026-12-14 | medium | 4 h | Databases | Index comparison
+2026-12-17 | high | 7.5 h | Functional Programming | Project review
+2026-12-20 | low | 2.5 h | Web Programming | Accessibility audit

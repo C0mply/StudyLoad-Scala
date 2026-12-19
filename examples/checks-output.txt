@@ -1,0 +1,16 @@
+PASS | quoted commas, escaped quotes and empty final field
+PASS | malformed quote syntax
+PASS | BOM and blank rows
+PASS | invalid header and header-only input
+PASS | multiple row errors retain line numbers
+PASS | duplicate IDs are rejected
+PASS | invalid window and limit
+PASS | inclusive dates, overdue, later and completed partitions
+PASS | Monday buckets and strict overload comparison
+PASS | weeks can cross calendar years
+PASS | busiest day uses combined hours and earliest tie
+PASS | queue resolves ties by priority, effort and ID
+PASS | empty analysis has no busiest day or queue
+PASS | CLI returns a readable validation error without output
+PASS | CLI does not read a file for invalid arguments
+15 checks passed

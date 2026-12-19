@@ -1,0 +1,11 @@
+id,course,title,due,hours,priority,status
+FP-01,Functional Programming,Accumulator exercise,2026-12-06,2,high,open
+DB-01,Databases,Schema draft,2026-12-08,4.5,medium,open
+FP-02,Functional Programming,"Parse CSV, preserve quotes",2026-12-10,6,high,open
+WEB-01,Web Programming,Client-side validation,2026-12-10,5,medium,open
+ST-01,Statistics,Problem set,2026-12-12,3,low,open
+DB-02,Databases,Index comparison,2026-12-14,4,medium,open
+FP-03,Functional Programming,Project review,2026-12-17,7.5,high,open
+WEB-02,Web Programming,Accessibility audit,2026-12-20,2.5,low,open
+ST-02,Statistics,Completed practice quiz,2026-12-10,4,high,done
+FP-04,Functional Programming,Retrospective,2026-12-21,2,medium,open
